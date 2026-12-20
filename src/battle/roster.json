@@ -1,0 +1,3134 @@
+{
+ "sourceNote": "Stats/weapons/abilities/base sizes harvested from Warmachine Academy MkIV model pages (see docs/rules/warmachine-mkiv/README.md). Models ripped from Warmachine Tactics (see Warmachine Tactics/README.md).",
+ "units": {
+  "maddox": {
+   "key": "maddox",
+   "name": "Major Beth Maddox",
+   "faction": "Cygnar",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 6,
+   "mat": 7,
+   "rat": 6,
+   "def": 15,
+   "arm": 16,
+   "health": 16,
+   "arc": 6,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Tempest",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Stall"
+    },
+    {
+     "name": "Storm Strike",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 10,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Electricity, Lightning Generator"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Resistance: Electricity",
+    "Dual Attack",
+    "Field Marshal"
+   ],
+   "spells": [
+    "Dauntless Resolve",
+    "Electrical Blast",
+    "Onslaught",
+    "Snipe",
+    "Solid Ground"
+   ],
+   "feat": "While in Maddox's control range, friendly Faction models' weapons gain +2 POW and Beat Back. Thundering Rage lasts for one turn. ''(Beat Back)''",
+   "academyTitle": "Major Beth Maddox",
+   "proxyNote": "Proxy: Haley model stands in for Maddox (no Maddox model in the Warmachine Tactics rip).",
+   "model": {
+    "glb": "battle/models/maddox.glb",
+    "diffuse": "battle/models/maddox_d.webp",
+    "normal": "battle/models/maddox_n.webp",
+    "specular": "battle/models/maddox_s.webp",
+    "emissive": "battle/models/maddox_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "caine": {
+   "key": "caine",
+   "name": "Lieutenant Allister Caine",
+   "faction": "Cygnar",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 7,
+   "mat": 6,
+   "rat": 8,
+   "def": 17,
+   "arm": 13,
+   "health": 15,
+   "arc": 6,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Sword",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 8,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Spellstorm Pistol x2",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 8,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Magical, Reload"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Gunfighter",
+    "Damage Type: Magical",
+    "Range Amplifier"
+   ],
+   "spells": [
+    "Blur",
+    "Deadeye",
+    "Snipe",
+    "Teleport",
+    "Thunder Strike"
+   ],
+   "feat": "Caine can make a basic Spellstorm Pistol attack against every enemy model currently in his control range, ignoring intervening models. Caine cannot use Maelstrom while he is engaged. Maelstrom attacks are simultaneous.",
+   "academyTitle": "Lieutenant Allister Caine",
+   "proxyNote": "Proxy: Allison Jakes model stands in for Caine (no Caine model in the rip).",
+   "model": {
+    "glb": "battle/models/caine.glb",
+    "diffuse": "battle/models/caine_d.webp",
+    "normal": "battle/models/caine_n.webp",
+    "specular": "battle/models/caine_s.webp",
+    "emissive": "battle/models/caine_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "firefly": {
+   "key": "firefly",
+   "name": "Firefly",
+   "faction": "Cygnar",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": 6,
+   "def": 13,
+   "arm": 16,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "8",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Electro Glaive",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Disruption"
+    },
+    {
+     "name": "Storm Blaster",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Electricity, Lightning Generator"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack",
+    "Accumulator",
+    "Ionization"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Firefly",
+   "proxyNote": "Proxy: HalfJack model stands in for the Firefly (no Firefly model in the rip).",
+   "model": {
+    "glb": "battle/models/firefly.glb",
+    "diffuse": "battle/models/firefly_d.webp",
+    "normal": "battle/models/firefly_n.webp",
+    "specular": "battle/models/firefly_s.webp",
+    "emissive": "battle/models/firefly_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "lancer": {
+   "key": "lancer",
+   "name": "Lancer",
+   "faction": "Cygnar",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": null,
+   "def": 13,
+   "arm": 16,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Shock Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield, Critical Cortex Damage, Shock Field"
+    },
+    {
+     "name": "War Spear",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Arc Node",
+    "Set Defense"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Lancer",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/lancer.glb",
+    "diffuse": "battle/models/lancer_d.webp",
+    "normal": "battle/models/lancer_n.webp",
+    "specular": "battle/models/lancer_s.webp",
+    "emissive": "battle/models/lancer_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "ironclad": {
+   "key": "ironclad",
+   "name": "Ironclad",
+   "faction": "Cygnar",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 5,
+   "mat": 7,
+   "rat": null,
+   "def": 12,
+   "arm": 18,
+   "health": 30,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Quake Hammer",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 18,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Knockdown, Tremor"
+    },
+    {
+     "name": "Open Fist",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Ironclad",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/ironclad.glb",
+    "diffuse": "battle/models/ironclad_d.webp",
+    "normal": "battle/models/ironclad_n.webp",
+    "specular": "battle/models/ironclad_s.webp",
+    "emissive": "battle/models/ironclad_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "charger": {
+   "key": "charger",
+   "name": "Charger",
+   "faction": "Cygnar",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": 6,
+   "def": 13,
+   "arm": 16,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "8",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Battle Hammer",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Dual Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Powerful Attack, Reload"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Charger",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/charger.glb",
+    "diffuse": "battle/models/charger_d.webp",
+    "normal": "battle/models/charger_n.webp",
+    "specular": "battle/models/charger_s.webp",
+    "emissive": "battle/models/charger_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "defender": {
+   "key": "defender",
+   "name": "Defender",
+   "faction": "Cygnar",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 5,
+   "mat": 7,
+   "rat": 6,
+   "def": 12,
+   "arm": 18,
+   "health": 30,
+   "arc": null,
+   "ctrl": null,
+   "pc": "12",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Shock Hammer",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Cortex Damage"
+    },
+    {
+     "name": "Heavy Barrel",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 16,
+     "pow": 15,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": ""
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Defender",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/defender.glb",
+    "diffuse": "battle/models/defender_d.webp",
+    "normal": "battle/models/defender_n.webp",
+    "specular": "battle/models/defender_s.webp",
+    "emissive": "battle/models/defender_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "sorscha": {
+   "key": "sorscha",
+   "name": "Kommandant Sorscha Kratikoff",
+   "faction": "Khador",
+   "type": "warcaster",
+   "baseMm": 40,
+   "spd": 4,
+   "mat": 7,
+   "rat": 6,
+   "def": 12,
+   "arm": 18,
+   "health": 17,
+   "arc": 6,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Frostfang",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Critical, Freeze"
+    },
+    {
+     "name": "Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 12,
+     "pow": 13,
+     "powBlast": 7,
+     "rof": "1",
+     "aoe": "2",
+     "notes": "Arcing Fire"
+    }
+   ],
+   "abilities": [
+    "Medium Base",
+    "Dual Attack",
+    "Flank",
+    "Repairable",
+    "Resistance: Cold",
+    "Storm's Embrace"
+   ],
+   "spells": [
+    "Iron Flesh",
+    "Redline",
+    "Wind Rush",
+    "Winter's Wrath"
+   ],
+   "feat": "Place d3+3 cloud effect templates anywhere completely in Sorscha's control range. These templates are hazards that remains in play for one round. A model without Resistance: Cold suffers 1 point of cold damage for each Dead of Winter template it enters or ends its activation within.",
+   "academyTitle": "Kommandant Sorscha Kratikoff",
+   "proxyNote": "Khador Mk3 box caster Kozlov has no published MkIV stats on Warmachine Academy; Kratikoff is the published caster used in both Khador presets.",
+   "model": {
+    "glb": "battle/models/sorscha.glb",
+    "diffuse": "battle/models/sorscha_d.webp",
+    "normal": "battle/models/sorscha_n.webp",
+    "specular": "battle/models/sorscha_s.webp",
+    "emissive": "battle/models/sorscha_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "juggernaut": {
+   "key": "juggernaut",
+   "name": "Juggernaut",
+   "faction": "Khador",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 6,
+   "rat": null,
+   "def": 10,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "10",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Open Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 15,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Ice Axe",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 19,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Freeze"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Juggernaut",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/juggernaut.glb",
+    "diffuse": "battle/models/juggernaut_d.webp",
+    "normal": "battle/models/juggernaut_n.webp",
+    "specular": "battle/models/juggernaut_s.webp",
+    "emissive": "battle/models/juggernaut_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "decimator": {
+   "key": "decimator",
+   "name": "Decimator",
+   "faction": "Khador",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 6,
+   "rat": 4,
+   "def": 10,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "13",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Rip Saw",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Sustained Attack"
+    },
+    {
+     "name": "Dozer",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 4,
+     "rng": 10,
+     "pow": 15,
+     "powBlast": null,
+     "rof": "2",
+     "aoe": "-",
+     "notes": "Beat Back"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Decimator",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/decimator.glb",
+    "diffuse": "battle/models/decimator_d.webp",
+    "normal": "battle/models/decimator_n.webp",
+    "specular": "battle/models/decimator_s.webp",
+    "emissive": "battle/models/decimator_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "destroyer": {
+   "key": "destroyer",
+   "name": "Destroyer",
+   "faction": "Khador",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 6,
+   "rat": 4,
+   "def": 10,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "13",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Executioner Axe",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Amputation"
+    },
+    {
+     "name": "Bombard",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 4,
+     "rng": 14,
+     "pow": 14,
+     "powBlast": 8,
+     "rof": "1",
+     "aoe": "3",
+     "notes": "Arcing Fire"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Destroyer",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/destroyer.glb",
+    "diffuse": "battle/models/destroyer_d.webp",
+    "normal": "battle/models/destroyer_n.webp",
+    "specular": "battle/models/destroyer_s.webp",
+    "emissive": "battle/models/destroyer_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "behemoth": {
+   "key": "behemoth",
+   "name": "Behemoth",
+   "faction": "Khador",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 7,
+   "rat": 5,
+   "def": 10,
+   "arm": 22,
+   "health": 36,
+   "arc": null,
+   "ctrl": null,
+   "pc": "23",
+   "fa": "C",
+   "weapons": [
+    {
+     "name": "Blast Fist x2",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 21,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Armor-Piercing"
+    },
+    {
+     "name": "Bombard x2",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 12,
+     "pow": 14,
+     "powBlast": 8,
+     "rof": "1",
+     "aoe": "3",
+     "notes": "Arcing Fire"
+    }
+   ],
+   "abilities": [
+    "Super Heavy Warjack",
+    "Unstoppable",
+    "Pathfinder",
+    "Dual Attack",
+    "Cavalry",
+    "Advanced Sub-Cortex",
+    "Bulldoze",
+    "Massive",
+    "Roadblock"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Behemoth, Spirit of Imperial Khador",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/behemoth.glb",
+    "diffuse": "battle/models/behemoth_d.webp",
+    "normal": "battle/models/behemoth_n.webp",
+    "specular": "battle/models/behemoth_s.webp",
+    "emissive": "battle/models/behemoth_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "agathia": {
+   "key": "agathia",
+   "name": "Bane Witch Agathia",
+   "faction": "Cryx",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 6,
+   "mat": 7,
+   "rat": null,
+   "def": 15,
+   "arm": 15,
+   "health": 16,
+   "arc": 7,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Death Kiss",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Blood Shadow"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Undead",
+    "Apparition",
+    "Dark Shroud",
+    "Field Marshal",
+    "Soul Taker: Cull Soul"
+   ],
+   "spells": [
+    "Ghost Walk",
+    "Hellfire",
+    "Hellwrought",
+    "Parasite",
+    "Vanish"
+   ],
+   "feat": "Models in Agathia's battlegroup currently in her control range are affected by Ghost Walk. Additionally, you can place each friendly faction Cohort model currently in Agathia's control range anywhere completely within 3\" of its current location. Shadowfall lasts for one turn.",
+   "academyTitle": "Bane Witch Agathia",
+   "proxyNote": "Proxy: Terminus model stands in for Agathia (no Agathia model in the rip).",
+   "model": {
+    "glb": "battle/models/agathia.glb",
+    "diffuse": "battle/models/agathia_d.webp",
+    "normal": "battle/models/agathia_n.webp",
+    "specular": "battle/models/agathia_s.webp",
+    "emissive": "battle/models/agathia_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "deathripper": {
+   "key": "deathripper",
+   "name": "Deathripper",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 7,
+   "mat": 5,
+   "rat": null,
+   "def": 14,
+   "arm": 14,
+   "health": 20,
+   "arc": null,
+   "ctrl": null,
+   "pc": "4",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Mandible",
+     "kind": "melee",
+     "mat": 5,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Sustained Attack"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Arc Node"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Deathripper",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/deathripper.glb",
+    "diffuse": "battle/models/deathripper_d.webp",
+    "normal": "battle/models/deathripper_n.webp",
+    "specular": "battle/models/deathripper_s.webp",
+    "emissive": "battle/models/deathripper_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "slayer": {
+   "key": "slayer",
+   "name": "Slayer",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 7,
+   "rat": null,
+   "def": 13,
+   "arm": 17,
+   "health": 28,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Death Claw x2",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA, Combo Strike"
+    },
+    {
+     "name": "Tusks",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Gladiator"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Slayer",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/slayer.glb",
+    "diffuse": "battle/models/slayer_d.webp",
+    "normal": "battle/models/slayer_n.webp",
+    "specular": "battle/models/slayer_s.webp",
+    "emissive": "battle/models/slayer_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "reaper": {
+   "key": "reaper",
+   "name": "Reaper",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 7,
+   "rat": 6,
+   "def": 13,
+   "arm": 17,
+   "health": 28,
+   "arc": null,
+   "ctrl": null,
+   "pc": "11",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Helldriver",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Sustained Attack"
+    },
+    {
+     "name": "Tusks",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Harpoon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 10,
+     "pow": 14,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Skewer"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Reaper",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/reaper.glb",
+    "diffuse": "battle/models/reaper_d.webp",
+    "normal": "battle/models/reaper_n.webp",
+    "specular": "battle/models/reaper_s.webp",
+    "emissive": "battle/models/reaper_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "deneghra": {
+   "key": "deneghra",
+   "name": "Deneghra, the Soul Weaver",
+   "faction": "Cryx",
+   "type": "warcaster",
+   "baseMm": 120,
+   "spd": 9,
+   "mat": 7,
+   "rat": 6,
+   "def": 15,
+   "arm": 18,
+   "health": 23,
+   "arc": 7,
+   "ctrl": 14,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Malefactor",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical"
+    },
+    {
+     "name": "Venomous Breath",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": null,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Corrosion, Continuous Effect: Corrosion"
+    }
+   ],
+   "abilities": [
+    "Huge Base",
+    "Unstoppable",
+    "Undead",
+    "Flight",
+    "Dual Attack",
+    "Construct",
+    "Cavalry",
+    "Reposition",
+    "Soul Mastery",
+    "Dark Whispers",
+    "Vengeful Spirits",
+    "Soul Taker: Cull Soul",
+    "Soul Weaver"
+   ],
+   "spells": [
+    "Ghost Walk",
+    "Grave Wind",
+    "Mortality",
+    "Scourge"
+   ],
+   "feat": "Deneghra immediately gains seven soul tokens.",
+   "academyTitle": "Deneghra, the Soul Weaver",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/deneghra.glb",
+    "diffuse": "battle/models/deneghra_d.webp",
+    "normal": "battle/models/deneghra_n.webp",
+    "specular": "battle/models/deneghra_s.webp",
+    "emissive": "battle/models/deneghra_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "defiler": {
+   "key": "defiler",
+   "name": "Defiler",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 7,
+   "mat": 5,
+   "rat": 5,
+   "def": 14,
+   "arm": 14,
+   "health": 20,
+   "arc": null,
+   "ctrl": null,
+   "pc": "6",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Bash",
+     "kind": "melee",
+     "mat": 5,
+     "rat": null,
+     "rng": 1,
+     "pow": 7,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Sludge Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": null,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Continuous Effect: Corrosion, Damage Type: Corrosion"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack",
+    "Arc Node"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Defiler",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/defiler.glb",
+    "diffuse": "battle/models/defiler_d.webp",
+    "normal": "battle/models/defiler_n.webp",
+    "specular": "battle/models/defiler_s.webp",
+    "emissive": "battle/models/defiler_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "nightwretch": {
+   "key": "nightwretch",
+   "name": "Nightwretch",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 7,
+   "mat": 5,
+   "rat": 5,
+   "def": 14,
+   "arm": 14,
+   "health": 20,
+   "arc": null,
+   "ctrl": null,
+   "pc": "6",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Bash",
+     "kind": "melee",
+     "mat": 5,
+     "rat": null,
+     "rng": 1,
+     "pow": 7,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Doomspitter",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 8,
+     "pow": 14,
+     "powBlast": 8,
+     "rof": "1",
+     "aoe": "2",
+     "notes": ""
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack",
+    "Arc Node"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Nightwretch",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/nightwretch.glb",
+    "diffuse": "battle/models/nightwretch_d.webp",
+    "normal": "battle/models/nightwretch_n.webp",
+    "specular": "battle/models/nightwretch_s.webp",
+    "emissive": "battle/models/nightwretch_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "deathjack": {
+   "key": "deathjack",
+   "name": "Deathjack",
+   "faction": "Cryx",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 7,
+   "rat": null,
+   "def": 12,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "20",
+   "fa": "C",
+   "weapons": [
+    {
+     "name": "Horns",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Beat Back, Damage Type: Magical"
+    },
+    {
+     "name": "Necroclaw",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 20,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Throw PA, Critical Decapitation"
+    },
+    {
+     "name": "Necroclaw",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 20,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Throw PA, Critical Decapitation"
+    }
+   ],
+   "abilities": [
+    "Super Heavy Warjack",
+    "Unstoppable",
+    "Gladiator",
+    "Advance Deployment",
+    "Hyper-Aggressive",
+    "Skulls of Hate",
+    "Soul Taker: Collector",
+    "Devour Soul",
+    "Necrotheurgy",
+    "Soul Generator"
+   ],
+   "spells": [
+    "Annihilation",
+    "Ghost Walk",
+    "Soul Shift"
+   ],
+   "feat": null,
+   "academyTitle": "Deathjack, Dark Apotheosis",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/deathjack.glb",
+    "diffuse": "battle/models/deathjack_d.webp",
+    "normal": "battle/models/deathjack_n.webp",
+    "specular": "battle/models/deathjack_s.webp",
+    "emissive": "battle/models/deathjack_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "malekus": {
+   "key": "malekus",
+   "name": "Malekus, Word of Truth",
+   "faction": "Protectorate",
+   "type": "warcaster",
+   "baseMm": 40,
+   "spd": 5,
+   "mat": 6,
+   "rat": 7,
+   "def": 14,
+   "arm": 17,
+   "health": 18,
+   "arc": 7,
+   "ctrl": 14,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Burning Blades",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Continuous Effect: Fire"
+    },
+    {
+     "name": "Scouring Flames",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 7,
+     "rng": null,
+     "pow": 13,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Magical, Damage Type: Fire, Continuous Effect: Fire, Combustive Fuel, Reload"
+    }
+   ],
+   "abilities": [
+    "Medium Base",
+    "Resistance: Fire",
+    "Dual Attack",
+    "Scourge the Unbeliever",
+    "Resourceful",
+    "Righteous Shroud",
+    "Reposition"
+   ],
+   "spells": [
+    "Banishing Ward",
+    "Bearer of Truth",
+    "Brand of Fire",
+    "Lawgiver's Judgement",
+    "Wildfire (Spell)"
+   ],
+   "feat": "While within Malekus' control range, friendly Faction models' ranged weapons gain Continuous Effect: Fire. Additionally, when Malekus makes a fire damage roll, roll an additional die. Firestorm lasts for one turn.",
+   "academyTitle": "Malekus, Word of Truth",
+   "proxyNote": "Proxy: Feora model stands in for Malekus (no Malekus model in the rip).",
+   "model": {
+    "glb": "battle/models/malekus.glb",
+    "diffuse": "battle/models/malekus_d.webp",
+    "normal": "battle/models/malekus_n.webp",
+    "specular": "battle/models/malekus_s.webp",
+    "emissive": "battle/models/malekus_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "repenter": {
+   "key": "repenter",
+   "name": "Repenter",
+   "faction": "Protectorate",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 5,
+   "mat": 6,
+   "rat": 5,
+   "def": 12,
+   "arm": 17,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "7",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "War Flail",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Chain Weapon"
+    },
+    {
+     "name": "Flamethrower",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": null,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Continuous Effect: Fire, Damage Type: Fire, Pistol"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Repenter",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/repenter.glb",
+    "diffuse": "battle/models/repenter_d.webp",
+    "normal": "battle/models/repenter_n.webp",
+    "specular": "battle/models/repenter_s.webp",
+    "emissive": "battle/models/repenter_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "revenger": {
+   "key": "revenger",
+   "name": "Revenger",
+   "faction": "Protectorate",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 5,
+   "mat": 6,
+   "rat": 5,
+   "def": 12,
+   "arm": 17,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "6-9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Battle Mace",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Repulsor Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield, Repel"
+    },
+    {
+     "name": "Halberd",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 15,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Flail",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Fire, Chain"
+    },
+    {
+     "name": "Grenade Launcher",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 10,
+     "pow": 14,
+     "powBlast": 9,
+     "rof": "1",
+     "aoe": "2",
+     "notes": "Damage Type: Fire, Continuous Effect: Fire"
+    },
+    {
+     "name": "Purifier",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": null,
+     "pow": 13,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Fire, Continuous Effect: Fire"
+    },
+    {
+     "name": "Blazer",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 10,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "2",
+     "aoe": "-",
+     "notes": "Damage Type: Fire, Continuous Effect: Fire, Both Barrels"
+    },
+    {
+     "name": "Skyhammer",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 14,
+     "pow": 13,
+     "powBlast": 8,
+     "rof": "1",
+     "aoe": "2",
+     "notes": "Reload"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack",
+    "Sanctified Hull"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Revenger",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/revenger.glb",
+    "diffuse": "battle/models/revenger_d.webp",
+    "normal": "battle/models/revenger_n.webp",
+    "specular": "battle/models/revenger_s.webp",
+    "emissive": "battle/models/revenger_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "castigator": {
+   "key": "castigator",
+   "name": "Castigator (Avatar stand-in)",
+   "faction": "Protectorate",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 8,
+   "rat": null,
+   "def": 10,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "20",
+   "fa": "C",
+   "weapons": [
+    {
+     "name": "Blazing Wrath",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 3,
+     "pow": 21,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Critical Fire, Blessed"
+    },
+    {
+     "name": "Divine Shield",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 2,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield, Damage Type: Magical, Blessed"
+    }
+   ],
+   "abilities": [
+    "Super Heavy Warjack",
+    "Holy Vessel",
+    "Sacred Ward",
+    "Lawgiver's Gaze",
+    "Divine Wrath",
+    "Heavy Boiler",
+    "Guardian of the Gifts"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Avatar of Menoth, Manifestation of the Lawgiver",
+   "proxyNote": "Proxy: Extreme Crusader model stands in for the Castigator (no Castigator model in the rip); stats shown are the published Avatar of Menoth card used as this preset's heavy stand-in (see roster note).",
+   "model": {
+    "glb": "battle/models/castigator.glb",
+    "diffuse": "battle/models/castigator_d.webp",
+    "normal": "battle/models/castigator_n.webp",
+    "specular": "battle/models/castigator_s.webp",
+    "emissive": "battle/models/castigator_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "kreoss": {
+   "key": "kreoss",
+   "name": "Grand Exemplar Kreoss",
+   "faction": "Protectorate",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 5,
+   "mat": 8,
+   "rat": null,
+   "def": 14,
+   "arm": 17,
+   "health": 18,
+   "arc": 7,
+   "ctrl": 14,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Justifier",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 2,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Life Trader, Smite_(\u2605Attack)"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Tough",
+    "Imperishable Conviction",
+    "Paragon of the Faith"
+   ],
+   "spells": [
+    "Assail",
+    "Chasten",
+    "Cleansing Fire Leader Spell",
+    "Inviolable Resolve",
+    "Sacrosanct"
+   ],
+   "feat": "When a friendly Faction model makes a melee attack against an enemy model while the enemy model is in Kreoss' control range, the attack automatically hits. While in Kreoss' control range, friendly Faction models can make one additional melee attack during their Combat Actions. Strength of Arms lasts",
+   "academyTitle": "Grand Exemplar Kreoss",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/kreoss.glb",
+    "diffuse": "battle/models/kreoss_d.webp",
+    "normal": "battle/models/kreoss_n.webp",
+    "specular": "battle/models/kreoss_s.webp",
+    "emissive": "battle/models/kreoss_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "crusader": {
+   "key": "crusader",
+   "name": "Crusader",
+   "faction": "Protectorate",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 6,
+   "rat": 5,
+   "def": 10,
+   "arm": 19,
+   "health": 32,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9-13",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Battle Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield"
+    },
+    {
+     "name": "Blazing Star",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 18,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Chain Weapon, Thresher"
+    },
+    {
+     "name": "Flame Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 17,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA, Critical Fire"
+    },
+    {
+     "name": "Flame Pike",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 19,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Pitch, Powerful Charge"
+    },
+    {
+     "name": "Inferno Mace",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 20,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Fire"
+    },
+    {
+     "name": "Condemner",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 12,
+     "pow": 16,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Flare, Damage Type: Fire, Continuous Effect: Fire"
+    },
+    {
+     "name": "Flame Belcher",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 10,
+     "pow": 15,
+     "powBlast": 9,
+     "rof": "1",
+     "aoe": "3",
+     "notes": "Damage Type: Fire, Continuous Effect: Fire"
+    },
+    {
+     "name": "Heavy Purifier",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": null,
+     "pow": 16,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol, Damage Type: Fire, Continuous Effect: Fire"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack",
+    "Heavy Boiler",
+    "Sanctified Hull"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Crusader",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/crusader.glb",
+    "diffuse": "battle/models/crusader_d.webp",
+    "normal": "battle/models/crusader_n.webp",
+    "specular": "battle/models/crusader_s.webp",
+    "emissive": "battle/models/crusader_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "avatar": {
+   "key": "avatar",
+   "name": "Avatar of Menoth",
+   "faction": "Protectorate",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 4,
+   "mat": 8,
+   "rat": null,
+   "def": 10,
+   "arm": 20,
+   "health": 34,
+   "arc": null,
+   "ctrl": null,
+   "pc": "20",
+   "fa": "C",
+   "weapons": [
+    {
+     "name": "Blazing Wrath",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 3,
+     "pow": 21,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Critical Fire, Blessed"
+    },
+    {
+     "name": "Divine Shield",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 2,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield, Damage Type: Magical, Blessed"
+    }
+   ],
+   "abilities": [
+    "Super Heavy Warjack",
+    "Holy Vessel",
+    "Sacred Ward",
+    "Lawgiver's Gaze",
+    "Divine Wrath",
+    "Heavy Boiler",
+    "Guardian of the Gifts"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Avatar of Menoth, Manifestation of the Lawgiver",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/avatar.glb",
+    "diffuse": "battle/models/avatar_d.webp",
+    "normal": "battle/models/avatar_n.webp",
+    "specular": "battle/models/avatar_s.webp",
+    "emissive": "battle/models/avatar_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "helynna": {
+   "key": "helynna",
+   "name": "Magister Helynna",
+   "faction": "Retribution",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 6,
+   "mat": null,
+   "rat": null,
+   "def": 15,
+   "arm": 15,
+   "health": 16,
+   "arc": 7,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Redirection",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Force Grip"
+    },
+    {
+     "name": "Redirection Bolt",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 12,
+     "pow": 11,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Damage Type: Magical, Pistol, Force Grip"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Dual Attack",
+    "Field Marshal",
+    "Repair",
+    "Tune Up"
+   ],
+   "spells": [
+    "Deflection",
+    "Force Strike",
+    "Hand of Destruction",
+    "Obliteration",
+    "Rhythm of War"
+   ],
+   "feat": "Remove all damage from extra-large and smaller based models in Helynna's battlegroup currently in her control range. Additionally, while in Helynna's control range, friendly Faction models gain +3 ARM and friendly Faction warjack models do not suffer the effects of crippled systems. Arcantrik Aptitu",
+   "academyTitle": "Magister Helynna",
+   "proxyNote": "Proxy: Rahn model stands in for Helynna (no Helynna model in the rip).",
+   "model": {
+    "glb": "battle/models/helynna.glb",
+    "diffuse": "battle/models/helynna_d.webp",
+    "normal": "battle/models/helynna_n.webp",
+    "specular": "battle/models/helynna_s.webp",
+    "emissive": "battle/models/helynna_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "chimera": {
+   "key": "chimera",
+   "name": "Chimera",
+   "faction": "Retribution",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": null,
+   "def": 12,
+   "arm": 16,
+   "health": 22,
+   "arc": null,
+   "ctrl": null,
+   "pc": "7",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Glaive",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Glaive",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Arc Node",
+    "Apparition",
+    "Generator",
+    "Phantasmal Field"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Chimera",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/chimera.glb",
+    "diffuse": null,
+    "normal": null,
+    "specular": null,
+    "emissive": null,
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "griffon": {
+   "key": "griffon",
+   "name": "Griffon",
+   "faction": "Retribution",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": null,
+   "def": 12,
+   "arm": 16,
+   "health": 22,
+   "arc": null,
+   "ctrl": null,
+   "pc": "8",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield"
+    },
+    {
+     "name": "Halberd",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Powerful Charge"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Fleet",
+    "Generator",
+    "Pathfinder"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Griffon",
+   "proxyNote": "Proxy: Gorgon model stands in for the Griffon (no Griffon model in the rip).",
+   "model": {
+    "glb": "battle/models/griffon.glb",
+    "diffuse": "battle/models/griffon_d.webp",
+    "normal": "battle/models/griffon_n.webp",
+    "specular": "battle/models/griffon_s.webp",
+    "emissive": "battle/models/griffon_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "manticore": {
+   "key": "manticore",
+   "name": "Manticore",
+   "faction": "Retribution",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 6,
+   "rat": 5,
+   "def": 12,
+   "arm": 18,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "13",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Saber Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Saber Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Cyclone Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "d3+1",
+     "aoe": "-",
+     "notes": "Damage Type: Magical, Volume Fire"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack",
+    "Generator",
+    "Headbutt PA",
+    "Slam PA",
+    "Trample PA"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Manticore",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/manticore.glb",
+    "diffuse": null,
+    "normal": null,
+    "specular": null,
+    "emissive": null,
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "ravyn": {
+   "key": "ravyn",
+   "name": "Ravyn, The Eternal Light",
+   "faction": "Retribution",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 6,
+   "mat": null,
+   "rat": null,
+   "def": 15,
+   "arm": 16,
+   "health": 16,
+   "arc": 7,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Blade",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Weapon Master, Thresher"
+    },
+    {
+     "name": "Hellebore",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 7,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Damage Type: Magical, Pistol, Blaster"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Dual Attack",
+    "Battle Plan",
+    "Fight to the Last",
+    "Precision Strike",
+    "Press the Advantage",
+    "Quick Work"
+   ],
+   "spells": [
+    "Mirage",
+    "Open Fire",
+    "Snipe",
+    "Tides of War",
+    "Veil of Mists"
+   ],
+   "feat": "While in Ravyn's control range, friendly Faction models gain boosted ranged attack rolls and Swift Hunter. Firestorm lasts for one turn.",
+   "academyTitle": "Ravyn, The Eternal Light",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/ravyn.glb",
+    "diffuse": "battle/models/ravyn_d.webp",
+    "normal": "battle/models/ravyn_n.webp",
+    "specular": "battle/models/ravyn_s.webp",
+    "emissive": "battle/models/ravyn_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "vyros": {
+   "key": "vyros",
+   "name": "Vyros, Incissar of the Dawnguard",
+   "faction": "Retribution",
+   "type": "warcaster",
+   "baseMm": 50,
+   "spd": 8,
+   "mat": 8,
+   "rat": 6,
+   "def": 15,
+   "arm": 18,
+   "health": 18,
+   "arc": 6,
+   "ctrl": 14,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Extremus",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 2,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical"
+    },
+    {
+     "name": "Extremus Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 10,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Damage Type: Magical, Pistol, Reload"
+    }
+   ],
+   "abilities": [
+    "Large Base",
+    "Dual Attack",
+    "Unstoppable",
+    "Cavalry",
+    "Birds Eye",
+    "Reposition"
+   ],
+   "spells": [
+    "Deceleration",
+    "Easy Rider",
+    "Lock the Target",
+    "Synergy",
+    "Twister"
+   ],
+   "feat": "When one or more friendly Faction models are destroyed or removed from play by an enemy attack while in Vyros' control range at any time except while advancing, immediately after the attack is resolved one friendly Faction model in Vyros' control range can advance up to 3\". Tide of Battle lasts for ",
+   "academyTitle": "Vyros, Incissar of the Dawnguard",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/vyros.glb",
+    "diffuse": "battle/models/vyros_d.webp",
+    "normal": "battle/models/vyros_n.webp",
+    "specular": "battle/models/vyros_s.webp",
+    "emissive": "battle/models/vyros_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "hydra": {
+   "key": "hydra",
+   "name": "Hydra",
+   "faction": "Retribution",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 6,
+   "mat": 6,
+   "rat": 5,
+   "def": 12,
+   "arm": 18,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "12",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Force Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Force Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Force Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Damage Type: Magical, Focus-Powered"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Dual Attack",
+    "Focus Battery",
+    "Generator",
+    "Headbutt PA",
+    "Kinetic Capacitor",
+    "Slam PA",
+    "Trample PA"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Hydra",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/hydra.glb",
+    "diffuse": "battle/models/hydra_d.webp",
+    "normal": "battle/models/hydra_n.webp",
+    "specular": "battle/models/hydra_s.webp",
+    "emissive": "battle/models/hydra_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "magnus": {
+   "key": "magnus",
+   "name": "Magnus the Traitor",
+   "faction": "Mercenaries",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 5,
+   "mat": 7,
+   "rat": 6,
+   "def": 14,
+   "arm": 17,
+   "health": 17,
+   "arc": 6,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Foecleaver",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Damage Type: Magical, Powerful Attack"
+    },
+    {
+     "name": "Mechanikal Arm",
+     "kind": "melee",
+     "mat": 7,
+     "rat": null,
+     "rng": 1,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Knockdown"
+    },
+    {
+     "name": "Scattergun",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": null,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Tough",
+    "Dual Attack",
+    "Feign Death",
+    "Repair",
+    "Resourceful"
+   ],
+   "spells": [
+    "Arcantrik Bolt",
+    "Blur",
+    "Death Ward",
+    "Iron Aggression",
+    "Scourge",
+    "Snipe"
+   ],
+   "feat": "Models in Magnus' battlegroup currently in his control range can make a full advance or run after all friendly models have completed their activations this turn. Warjacks do not have to spend focus to run during this movement. Hit & Run lasts for one turn.",
+   "academyTitle": "Magnus the Traitor",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/magnus.glb",
+    "diffuse": "battle/models/magnus_d.webp",
+    "normal": "battle/models/magnus_n.webp",
+    "specular": "battle/models/magnus_s.webp",
+    "emissive": "battle/models/magnus_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "ashlynn": {
+   "key": "ashlynn",
+   "name": "Ashlynn d'Elyse",
+   "faction": "Mercenaries",
+   "type": "warcaster",
+   "baseMm": 30,
+   "spd": 6,
+   "mat": 8,
+   "rat": 7,
+   "def": 17,
+   "arm": 15,
+   "health": 16,
+   "arc": 6,
+   "ctrl": 12,
+   "pc": null,
+   "fa": null,
+   "weapons": [
+    {
+     "name": "Nemesis",
+     "kind": "melee",
+     "mat": 8,
+     "rat": null,
+     "rng": 1,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Weapon Master, Damage Type: Magical, Lunge"
+    },
+    {
+     "name": "Hand Cannon",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 7,
+     "rng": 12,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol"
+    }
+   ],
+   "abilities": [
+    "Small Base",
+    "Unstoppable",
+    "Gunfighter",
+    "Dual Attack",
+    "Riposte"
+   ],
+   "spells": [
+    "Admonition",
+    "Chosen Ground",
+    "Distraction",
+    "Flashing Blade",
+    "Gallows",
+    "Quicken"
+   ],
+   "feat": "While in Ashlynn's control range, models gain two additional dice on their attack rolls. For each of those attack rolls, you choose two dice rolled to be discarded. Roulette lasts for one round.",
+   "academyTitle": "Ashlynn d'Elyse",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/ashlynn.glb",
+    "diffuse": "battle/models/ashlynn_d.webp",
+    "normal": "battle/models/ashlynn_n.webp",
+    "specular": "battle/models/ashlynn_s.webp",
+    "emissive": "battle/models/ashlynn_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "nomad": {
+   "key": "nomad",
+   "name": "Nomad",
+   "faction": "Mercenaries",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 5,
+   "mat": 6,
+   "rat": null,
+   "def": 10,
+   "arm": 18,
+   "health": 30,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Open Fist",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA, Buckler"
+    },
+    {
+     "name": "Battle Blade",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 18,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Powerful Charge"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Tried & True"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Nomad",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/nomad.glb",
+    "diffuse": "battle/models/nomad_d.webp",
+    "normal": "battle/models/nomad_n.webp",
+    "specular": "battle/models/nomad_s.webp",
+    "emissive": "battle/models/nomad_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "renegade": {
+   "key": "renegade",
+   "name": "Renegade",
+   "faction": "Mercenaries",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 5,
+   "mat": 6,
+   "rat": 6,
+   "def": 11,
+   "arm": 17,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "11",
+   "fa": "2",
+   "weapons": [
+    {
+     "name": "Shredder",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Critical Shred, Sustained Attack"
+    },
+    {
+     "name": "Obliterator",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 6,
+     "rng": 12,
+     "pow": 15,
+     "powBlast": 8,
+     "rof": "1",
+     "aoe": "3",
+     "notes": "Buckler, Arcing Fire, Critical Knockdown"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Dual Attack",
+    "Arc Node"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Renegade",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/renegade.glb",
+    "diffuse": "battle/models/renegade_d.webp",
+    "normal": "battle/models/renegade_n.webp",
+    "specular": "battle/models/renegade_s.webp",
+    "emissive": "battle/models/renegade_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "talon": {
+   "key": "talon",
+   "name": "Talon",
+   "faction": "Mercenaries",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": null,
+   "def": 12,
+   "arm": 16,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "6",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 12,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield"
+    },
+    {
+     "name": "Stun Lance",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 13,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Powerful Charge, Stall"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Shield Guard",
+    "Tried & True"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Talon",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/talon.glb",
+    "diffuse": "battle/models/talon_d.webp",
+    "normal": "battle/models/talon_n.webp",
+    "specular": "battle/models/talon_s.webp",
+    "emissive": "battle/models/talon_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "vanguard": {
+   "key": "vanguard",
+   "name": "Vanguard",
+   "faction": "Mercenaries",
+   "type": "warjack",
+   "baseMm": 40,
+   "spd": 6,
+   "mat": 6,
+   "rat": 5,
+   "def": 13,
+   "arm": 17,
+   "health": 26,
+   "arc": null,
+   "ctrl": null,
+   "pc": "9",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Shield",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 11,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Shield"
+    },
+    {
+     "name": "Guisarme",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 14,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": ""
+    },
+    {
+     "name": "Shield Gun",
+     "kind": "ranged",
+     "mat": null,
+     "rat": 5,
+     "rng": 8,
+     "pow": 12,
+     "powBlast": null,
+     "rof": "1",
+     "aoe": "-",
+     "notes": "Pistol"
+    }
+   ],
+   "abilities": [
+    "Light Warjack",
+    "Resistance: Fire",
+    "Resistance: Corrosion",
+    "Dual Attack",
+    "Anchor",
+    "Set Defense",
+    "Shield Guard"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Vanguard",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/vanguard.glb",
+    "diffuse": "battle/models/vanguard_d.webp",
+    "normal": "battle/models/vanguard_n.webp",
+    "specular": "battle/models/vanguard_s.webp",
+    "emissive": "battle/models/vanguard_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  },
+  "mangler": {
+   "key": "mangler",
+   "name": "Mangler",
+   "faction": "Mercenaries",
+   "type": "warjack",
+   "baseMm": 50,
+   "spd": 5,
+   "mat": 6,
+   "rat": null,
+   "def": 11,
+   "arm": 19,
+   "health": 30,
+   "arc": null,
+   "ctrl": null,
+   "pc": "13",
+   "fa": "4",
+   "weapons": [
+    {
+     "name": "Punching Spike",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 1,
+     "pow": 16,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Throw PA"
+    },
+    {
+     "name": "Wrecker",
+     "kind": "melee",
+     "mat": 6,
+     "rat": null,
+     "rng": 2,
+     "pow": 18,
+     "powBlast": null,
+     "rof": null,
+     "aoe": null,
+     "notes": "Chain Weapon, Thresher"
+    }
+   ],
+   "abilities": [
+    "Heavy Warjack",
+    "Aggressive",
+    "Heavy Boiler"
+   ],
+   "spells": [],
+   "feat": null,
+   "academyTitle": "Mangler",
+   "proxyNote": null,
+   "model": {
+    "glb": "battle/models/mangler.glb",
+    "diffuse": "battle/models/mangler_d.webp",
+    "normal": "battle/models/mangler_n.webp",
+    "specular": "battle/models/mangler_s.webp",
+    "emissive": "battle/models/mangler_e.webp",
+    "animations": {
+     "idle": null,
+     "melee": null,
+     "ranged": null,
+     "death": null
+    }
+   }
+  }
+ },
+ "armies": [
+  {
+   "id": "cygnar-box",
+   "faction": "Cygnar",
+   "name": "Cygnar Battlegroup Box (Mk3)",
+   "units": [
+    "maddox",
+    "firefly",
+    "lancer",
+    "ironclad"
+   ],
+   "sourceNote": "Retail Mk3 Cygnar Battlegroup contents: Major Beth Maddox, Firefly, Lancer, Ironclad."
+  },
+  {
+   "id": "cygnar-legacy",
+   "faction": "Cygnar",
+   "name": "Cygnar Legacy Battlegroup",
+   "units": [
+    "caine",
+    "charger",
+    "lancer",
+    "defender"
+   ],
+   "sourceNote": "Legacy-legal learning list (Caine + Charger/Lancer/Defender). Caine's MkIV stats are published on Warmachine Academy; his model here is a labeled proxy."
+  },
+  {
+   "id": "khador-box",
+   "faction": "Khador",
+   "name": "Khador Battlegroup Box (Mk3)",
+   "units": [
+    "sorscha",
+    "juggernaut",
+    "decimator"
+   ],
+   "sourceNote": "Retail Mk3 Khador Battlegroup contents: Lord Kozlov, Juggernaut, Decimator. Kozlov's MkIV stats are not published on Academy, so the published Kratikoff card is used for the caster slot."
+  },
+  {
+   "id": "khador-legacy",
+   "faction": "Khador",
+   "name": "Khador Legacy Battlegroup",
+   "units": [
+    "sorscha",
+    "juggernaut",
+    "destroyer",
+    "behemoth"
+   ],
+   "sourceNote": "Legacy learning list built from published MkIV cards (Kratikoff, Juggernaut, Destroyer, Behemoth)."
+  },
+  {
+   "id": "cryx-box",
+   "faction": "Cryx",
+   "name": "Cryx Battlegroup Box (Mk3)",
+   "units": [
+    "agathia",
+    "deathripper",
+    "slayer",
+    "reaper"
+   ],
+   "sourceNote": "Retail Mk3 Cryx Battlegroup contents: Bane Witch Agathia, Deathripper, Slayer, Reaper."
+  },
+  {
+   "id": "cryx-legacy",
+   "faction": "Cryx",
+   "name": "Cryx Legacy Battlegroup",
+   "units": [
+    "deneghra",
+    "deathripper",
+    "defiler",
+    "nightwretch",
+    "deathjack"
+   ],
+   "sourceNote": "Legacy learning list built from published MkIV cards."
+  },
+  {
+   "id": "protectorate-box",
+   "faction": "Protectorate",
+   "name": "Protectorate Battlegroup Box (Mk3)",
+   "units": [
+    "malekus",
+    "repenter",
+    "revenger",
+    "castigator"
+   ],
+   "sourceNote": "Retail Mk3 Protectorate Battlegroup contents: Malekus, Repenter, Revenger, Castigator. Castigator has no model in the rip (Extreme Crusader proxy) and no Academy MkIV card, so its slot uses the published Avatar of Menoth card as a labeled stand-in."
+  },
+  {
+   "id": "protectorate-legacy",
+   "faction": "Protectorate",
+   "name": "Protectorate Legacy Battlegroup",
+   "units": [
+    "kreoss",
+    "crusader",
+    "repenter",
+    "avatar"
+   ],
+   "sourceNote": "Legacy learning list built from published MkIV cards."
+  },
+  {
+   "id": "retribution-box",
+   "faction": "Retribution",
+   "name": "Retribution Battlegroup Box (Mk3)",
+   "units": [
+    "helynna",
+    "chimera",
+    "griffon",
+    "manticore"
+   ],
+   "sourceNote": "Retail Mk3 Retribution Battlegroup Starter contents: Magister Helynna, Chimera, Griffon, Manticore."
+  },
+  {
+   "id": "retribution-legacy",
+   "faction": "Retribution",
+   "name": "Retribution Legacy Battlegroup",
+   "units": [
+    "ravyn",
+    "chimera",
+    "hydra",
+    "manticore"
+   ],
+   "sourceNote": "Legacy learning list built from published MkIV cards (Ravyn, Chimera, Hydra, Manticore). Vyros's published card is included in the roster for reference."
+  },
+  {
+   "id": "merc-classic",
+   "faction": "Mercenaries",
+   "name": "Mercenary Classic Battlegroup",
+   "units": [
+    "magnus",
+    "nomad",
+    "renegade",
+    "talon"
+   ],
+   "sourceNote": "Mercenaries had no Mk3 retail battlegroup box; this is the classic Magnus battlegroup from the Mercenary legacy roster (all models present in the rip)."
+  },
+  {
+   "id": "merc-legacy",
+   "faction": "Mercenaries",
+   "name": "Mercenary Legacy (Ashlynn)",
+   "units": [
+    "ashlynn",
+    "vanguard",
+    "mangler",
+    "nomad"
+   ],
+   "sourceNote": "Legacy learning list built from published MkIV cards."
+  }
+ ]
+}
